@@ -1,0 +1,15 @@
+{
+  "al.enableCodeAnalysis": true,
+  "al.codeAnalyzers": [
+    "${CodeCop}",
+    "${UICop}",
+    "${PerTenantExtensionCop}",
+    "${AppSourceCop}"
+  ],
+  "al.enableCodeActions": true,
+  "editor.formatOnSave": true,
+  "[al]": {
+    "editor.defaultFormatter": "ms-dynamics-smb.al",
+    "editor.tabSize": 4
+  }
+}

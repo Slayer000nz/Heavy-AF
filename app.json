@@ -1,0 +1,33 @@
+{
+  "id": "00000000-0000-0000-0000-000000000000",
+  "name": "Heavy-AF",
+  "publisher": "Default Publisher",
+  "version": "1.0.0.0",
+  "brief": "Business Central extension for Heavy-AF",
+  "description": "This extension provides functionality for the Heavy-AF project.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "24.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false
+  },
+  "runtime": "14.0",
+  "target": "Cloud",
+  "features": [
+    "TranslationFile"
+  ]
+}
